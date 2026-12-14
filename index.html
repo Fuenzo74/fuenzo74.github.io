@@ -1,7 +1,9 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
     <meta charset="UTF-8">
 
     <meta name="viewport"
@@ -9,8 +11,7 @@
 
     <meta name="description"
           content="FUENZO74 DEV LAB. Desarrollo de software,
-          robótica, inteligencia artificial e innovación STEAM.
-          Próximamente.">
+          robótica, inteligencia artificial e innovación STEAM.">
 
     <meta name="theme-color" content="#F1F5FC">
 
@@ -26,7 +27,15 @@
     <meta property="og:url"
           content="https://fuenzo74.github.io/">
 
-    <title>FUENZO74 | DEV LAB - Coming Soon</title>
+    <title>🚧 FUENZO74 | DEV LAB - Under Construction</title>
+
+    <!-- FAVICON DE CONSTRUCCION -->
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20x='5'%20y='16'%20width='54'%20height='32'%20rx='5'%20fill='%23FACC15'/%3E%3Cpath%20d='M8%2039L25%2016H36L13%2048H8ZM29%2048L52%2016H59V23L40%2048Z'%20fill='%2314234B'/%3E%3Cpath%20d='M14%2048V59M50%2048V59'%20stroke='%2364748B'%20stroke-width='6'/%3E%3C/svg%3E">
+
+    <!-- DESIGN SYSTEM -->
 
     <link rel="stylesheet"
           href="assets/css/main.css">
@@ -39,16 +48,25 @@
 
     <style>
 
+        /* =====================================
+           FUENZO74 // DEV LAB
+           Construction Edition
+           Version 0.0.3
+           ===================================== */
+
         body {
-            background: var(--gradient-background);
+            margin: 0;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
+            background: var(--gradient-background);
         }
+
+        /* HEADER */
 
         .launch-header {
             width: min(92%, 1440px);
-            margin: auto;
+            margin: 0 auto;
             padding: 20px 0;
             display: flex;
             align-items: center;
@@ -56,6 +74,8 @@
             flex-wrap: wrap;
             gap: 12px;
         }
+
+        /* MAIN CONTAINER */
 
         .launch-main {
             flex: 1;
@@ -68,12 +88,16 @@
             width: 100%;
             max-width: 920px;
             padding: clamp(24px, 5vw, 55px);
+
             text-align: center;
-            background: rgba(255,255,255,.88);
+            background: rgba(255, 255, 255, 0.90);
+
             border: 1px solid white;
             border-radius: 32px;
             box-shadow: var(--shadow-lg);
         }
+
+        /* TITLES */
 
         .launch-title {
             font-family: var(--font-heading);
@@ -92,19 +116,25 @@
             max-width: 650px;
             margin: 20px auto;
             color: var(--color-text-secondary);
+            line-height: 1.8;
         }
+
+        /* CONSTRUCTION */
 
         .construction-label {
             display: inline-block;
             padding: 12px 24px;
             margin: 16px 0;
+
             background: #FEF3C7;
             color: #92400E;
+
             border: 1px solid #FCD34D;
             border-radius: 12px;
+
             font-family: var(--font-code);
             font-weight: bold;
-            font-size: .9rem;
+            font-size: 0.9rem;
         }
 
         .construction-stripe {
@@ -112,6 +142,7 @@
             height: 10px;
             margin: 25px auto;
             border-radius: 6px;
+
             background: repeating-linear-gradient(
                 -45deg,
                 #FACC15 0,
@@ -120,6 +151,8 @@
                 #14234B 30px
             );
         }
+
+        /* DEVELOPMENT PROGRESS */
 
         .launch-progress {
             max-width: 500px;
@@ -136,28 +169,36 @@
         .progress-indeterminate::before {
             content: "";
             display: block;
+
             width: 35%;
             height: 100%;
+
             border-radius: 20px;
             background: var(--gradient-primary);
+
             animation: loading 3s ease-in-out infinite;
         }
 
         @keyframes loading {
+
             0% {
                 transform: translateX(-100%);
             }
+
             100% {
                 transform: translateX(300%);
             }
+
         }
 
         .system-message {
             color: #047857;
             font-family: var(--font-code);
-            font-size: .8rem;
+            font-size: 0.8rem;
             letter-spacing: 1px;
         }
+
+        /* SOCIAL NETWORKS */
 
         .social-links {
             display: flex;
@@ -171,12 +212,17 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
+            gap: 8px;
+
             padding: 12px 18px;
+
             background: white;
             border: 1px solid #DCE5F4;
             border-radius: 12px;
-            font-size: .85rem;
+
+            font-size: 0.85rem;
             font-weight: bold;
+
             transition: var(--transition-normal);
         }
 
@@ -187,15 +233,24 @@
             box-shadow: var(--shadow-md);
         }
 
+        /* FOOTER */
+
         .launch-footer {
             padding: 24px;
             text-align: center;
+
             color: var(--color-text-secondary);
             font-family: var(--font-code);
-            font-size: .75rem;
+            font-size: 0.75rem;
         }
 
+        /* RESPONSIVE DESIGN */
+
         @media (max-width: 480px) {
+
+            .launch-header {
+                padding: 15px 0;
+            }
 
             .launch-main {
                 padding: 12px;
@@ -208,15 +263,27 @@
 
             .social-link {
                 flex: 1 1 40%;
+                min-height: 44px;
+            }
+
+            .construction-label {
+                padding: 12px 15px;
+                font-size: 0.75rem;
             }
 
         }
+
+        /* ACCESSIBILITY */
 
         @media (prefers-reduced-motion: reduce) {
 
             .progress-indeterminate::before {
                 animation: none;
                 transform: translateX(90%);
+            }
+
+            .social-link:hover {
+                transform: none;
             }
 
         }
@@ -227,6 +294,8 @@
 
 <body>
 
+    <!-- HEADER -->
+
     <header class="launch-header">
 
         <a href="./" class="brand">
@@ -236,24 +305,36 @@
             </div>
 
             <div>
-                <span class="brand-name">fuenzo74</span>
-                <span class="brand-subtitle">DEV LAB</span>
+
+                <span class="brand-name">
+                    fuenzo74
+                </span>
+
+                <span class="brand-subtitle">
+                    DEV LAB
+                </span>
+
             </div>
 
         </a>
 
         <span class="status-badge status-online">
+
             <span class="status-dot"></span>
+
             ONLINE
+
         </span>
 
     </header>
+
+    <!-- MAIN CONTENT -->
 
     <main class="launch-main">
 
         <article class="launch-card fade-in">
 
-            <!-- TUX: CONSTRUCTION EDITION -->
+            <!-- TUX CONSTRUCTION EDITION -->
 
             <div class="mascot-container">
 
@@ -263,61 +344,105 @@
                      role="img"
                      aria-label="Tux de Linux con casco de construcción">
 
-                    <ellipse cx="120" cy="207"
-                             rx="86" ry="10"
+                    <!-- SHADOW -->
+
+                    <ellipse cx="120"
+                             cy="207"
+                             rx="86"
+                             ry="10"
                              fill="#CBD5E1"/>
 
-                    <ellipse cx="57" cy="131"
-                             rx="21" ry="43"
+                    <!-- LEFT WING -->
+
+                    <ellipse cx="57"
+                             cy="131"
+                             rx="21"
+                             ry="43"
                              fill="#172033"
                              transform="rotate(24 57 131)"/>
 
-                    <ellipse cx="183" cy="131"
-                             rx="21" ry="43"
+                    <!-- RIGHT WING -->
+
+                    <ellipse cx="183"
+                             cy="131"
+                             rx="21"
+                             ry="43"
                              fill="#172033"
                              transform="rotate(-24 183 131)"/>
 
-                    <ellipse cx="120" cy="130"
-                             rx="68" ry="77"
+                    <!-- BODY -->
+
+                    <ellipse cx="120"
+                             cy="130"
+                             rx="68"
+                             ry="77"
                              fill="#172033"/>
 
-                    <ellipse cx="120" cy="144"
-                             rx="48" ry="56"
+                    <!-- WHITE BELLY -->
+
+                    <ellipse cx="120"
+                             cy="144"
+                             rx="48"
+                             ry="56"
                              fill="#FFFFFF"/>
 
-                    <ellipse cx="84" cy="194"
-                             rx="33" ry="16"
+                    <!-- LEFT FOOT -->
+
+                    <ellipse cx="84"
+                             cy="194"
+                             rx="33"
+                             ry="16"
                              transform="rotate(-12 84 194)"
                              fill="#FBBF24"
                              stroke="#D97706"
                              stroke-width="2"/>
 
-                    <ellipse cx="156" cy="194"
-                             rx="33" ry="16"
+                    <!-- RIGHT FOOT -->
+
+                    <ellipse cx="156"
+                             cy="194"
+                             rx="33"
+                             ry="16"
                              transform="rotate(12 156 194)"
                              fill="#FBBF24"
                              stroke="#D97706"
                              stroke-width="2"/>
 
-                    <ellipse cx="120" cy="77"
-                             rx="57" ry="50"
+                    <!-- HEAD -->
+
+                    <ellipse cx="120"
+                             cy="77"
+                             rx="57"
+                             ry="50"
                              fill="#111827"/>
 
-                    <ellipse cx="102" cy="84"
-                             rx="19" ry="25"
-                             fill="white"/>
+                    <!-- EYES -->
 
-                    <ellipse cx="138" cy="84"
-                             rx="19" ry="25"
-                             fill="white"/>
+                    <ellipse cx="102"
+                             cy="84"
+                             rx="19"
+                             ry="25"
+                             fill="#FFFFFF"/>
 
-                    <ellipse cx="108" cy="85"
-                             rx="7" ry="11"
+                    <ellipse cx="138"
+                             cy="84"
+                             rx="19"
+                             ry="25"
+                             fill="#FFFFFF"/>
+
+                    <ellipse cx="108"
+                             cy="85"
+                             rx="7"
+                             ry="11"
                              fill="#111827"/>
 
-                    <ellipse cx="132" cy="85"
-                             rx="7" ry="11"
+                    <ellipse cx="132"
+                             cy="85"
+                             rx="7"
+                             ry="11"
                              fill="#111827"/>
+
+                    <!-- BEAK -->
 
                     <path d="M94 105 Q120 88 146 105
                              Q139 125 120 126
@@ -331,7 +456,7 @@
                           stroke="#D97706"
                           stroke-width="2"/>
 
-                    <!-- CASCO DE CONSTRUCCIÓN -->
+                    <!-- CONSTRUCTION HELMET -->
 
                     <path d="M53 55 Q57 10 120 8
                              Q183 10 187 55 Z"
@@ -343,8 +468,10 @@
                              L143 53 Q145 35 136 12"
                           fill="#FDE68A"/>
 
-                    <rect x="45" y="51"
-                          width="150" height="15"
+                    <rect x="45"
+                          y="51"
+                          width="150"
+                          height="15"
                           rx="7"
                           fill="#F59E0B"
                           stroke="#D97706"/>
@@ -354,49 +481,77 @@
                           stroke-width="5"
                           stroke-linecap="round"
                           fill="none"
-                          opacity=".75"/>
+                          opacity="0.75"/>
 
                 </svg>
 
             </div>
 
+            <!-- SYSTEM STATUS -->
+
             <p class="system-message">
+
                 [ DEVELOPMENT IN PROGRESS ]
+
             </p>
 
+            <!-- BRAND -->
+
             <h1 class="launch-title">
+
                 FUENZO74 // DEV LAB
+
             </h1>
 
             <h2 class="launch-subtitle gradient-text">
+
                 BUILD. CODE. INNOVATE.
+
             </h2>
 
             <p>
+
                 Software Development · Robotics · AI · STEAM
+
             </p>
 
-            <div class="construction-stripe"></div>
+            <!-- CONSTRUCTION STRIPE -->
+
+            <div class="construction-stripe"
+                 aria-hidden="true">
+            </div>
+
+            <!-- CONSTRUCTION MESSAGE -->
 
             <div class="construction-label">
+
                 🚧 UNDER CONSTRUCTION 🚧
+
             </div>
 
             <h2>
+
                 Estamos construyendo algo extraordinario.
+
             </h2>
 
             <p class="launch-description">
+
                 Un nuevo espacio para compartir proyectos,
                 código, robótica, inteligencia artificial,
                 educación STEAM e innovación tecnológica.
+
             </p>
 
             <p class="launch-description">
+
                 Muy pronto podrás explorar mis desarrollos,
                 experimentos, casos de estudio y experiencias
                 en el mundo de la tecnología.
+
             </p>
+
+            <!-- ANIMATED PROGRESS -->
 
             <div class="launch-progress">
 
@@ -405,54 +560,70 @@
                 </div>
 
                 <p class="system-message">
+
                     SYSTEM BUILDING... PLEASE STAND BY
+
                 </p>
 
             </div>
 
-            <div class="social-links">
+            <!-- SOCIAL NETWORKS -->
+
+            <nav class="social-links"
+                 aria-label="Redes sociales">
 
                 <a class="social-link"
                    href="https://github.com/Fuenzo74"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     GitHub
+
                 </a>
 
                 <a class="social-link"
                    href="https://www.youtube.com/@fuenzo74"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     YouTube
+
                 </a>
 
                 <a class="social-link"
                    href="https://www.instagram.com/fuenzo74/"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     Instagram
+
                 </a>
 
                 <a class="social-link"
                    href="https://www.tiktok.com/@fuenzo74"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     TikTok
+
                 </a>
 
-            </div>
+            </nav>
 
         </article>
 
     </main>
 
+    <!-- FOOTER -->
+
     <footer class="launch-footer">
 
         FUENZO74 © 2026 |
         POWERED BY GITHUB |
-        VERSION 0.0.2
+        VERSION 0.0.3
 
     </footer>
 
 </body>
+
 </html>
