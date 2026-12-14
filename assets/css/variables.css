@@ -1,0 +1,187 @@
+
+/* ==================================================
+   FUENZO74 // DEV LAB
+   Design System
+   Version: 0.1.0
+   Layer: Presentation
+   Architecture: DDD
+   ================================================== */
+
+:root {
+
+    /* 01. BRAND COLORS */
+
+    --color-primary: #2563EB;
+    --color-secondary: #8B5CF6;
+    --color-accent: #00C8F0;
+    --color-linux: #00D084;
+
+    /* 02. BACKGROUND COLORS */
+
+    --color-white: #FFFFFF;
+    --color-background: #F1F5FC;
+    --color-surface: #FFFFFF;
+    --color-surface-alt: #EAF2FF;
+
+    /* 03. TEXT COLORS */
+
+    --color-text: #14234B;
+    --color-text-secondary: #64748B;
+    --color-text-muted: #64748B;
+
+    /* 04. STATUS COLORS */
+
+    --color-success: #059669;
+    --color-warning: #D97706;
+    --color-danger: #DC2626;
+    --color-info: #2563EB;
+
+    /* 05. CODE EDITOR */
+
+    --code-background: #14234B;
+    --code-text: #E2E8F0;
+    --code-keyword: #C084FC;
+    --code-string: #86EFAC;
+    --code-function: #67E8F9;
+    --code-comment: #94A3B8;
+
+    /* 06. GRADIENTS */
+
+    --gradient-primary: linear-gradient(
+        135deg,
+        #00C8F0 0%,
+        #2563EB 50%,
+        #8B5CF6 100%
+    );
+
+    --gradient-background: linear-gradient(
+        135deg,
+        #FFFFFF 0%,
+        #E0F7FF 50%,
+        #EDE9FE 100%
+    );
+
+    --gradient-geek: linear-gradient(
+        120deg,
+        #00D084,
+        #00C8F0,
+        #2563EB
+    );
+
+    /* 07. TYPOGRAPHY */
+
+    --font-primary:
+        "Segoe UI",
+        system-ui,
+        -apple-system,
+        sans-serif;
+
+    --font-heading:
+        "Arial Black",
+        "Segoe UI",
+        sans-serif;
+
+    --font-code:
+        "Cascadia Code",
+        "Consolas",
+        "Courier New",
+        monospace;
+
+    --font-xs: 0.75rem;
+    --font-sm: 0.875rem;
+    --font-base: 1rem;
+    --font-md: 1.125rem;
+    --font-lg: 1.5rem;
+    --font-xl: 2rem;
+    --font-2xl: 3rem;
+
+    --font-hero: clamp(
+        2.5rem,
+        6vw,
+        5.5rem
+    );
+
+    /* 08. SPACING */
+
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+    --space-4xl: 96px;
+
+    /* 09. BORDER RADIUS */
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-xl: 28px;
+    --radius-full: 9999px;
+
+    /* 10. BORDERS */
+
+    --border-color: #DCE5F4;
+    --border-light: 1px solid #E2E8F0;
+    --border-primary: 1px solid #2563EB;
+
+    /* 11. SHADOWS */
+
+    --shadow-sm:
+        0 2px 8px rgba(20, 35, 75, 0.06);
+
+    --shadow-md:
+        0 8px 24px rgba(37, 99, 235, 0.10);
+
+    --shadow-lg:
+        0 20px 60px rgba(37, 99, 235, 0.15);
+
+    --shadow-glow:
+        0 0 24px rgba(0, 200, 240, 0.25);
+
+    --shadow-purple:
+        0 0 24px rgba(139, 92, 246, 0.20);
+
+    /* 12. GLASS EFFECT */
+
+    --glass-background:
+        rgba(255, 255, 255, 0.85);
+
+    --glass-border:
+        1px solid rgba(255, 255, 255, 0.65);
+
+    --glass-blur: 16px;
+
+    /* 13. LAYOUT */
+
+    --container-max: 1440px;
+    --header-height: 76px;
+    --sidebar-width: 260px;
+
+    /* 14. ANIMATIONS */
+
+    --transition-fast: 150ms ease;
+    --transition-normal: 300ms ease;
+    --transition-slow: 500ms ease;
+
+    /* 15. Z-INDEX */
+
+    --z-header: 100;
+    --z-menu: 200;
+    --z-overlay: 300;
+    --z-modal: 400;
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    :root {
+        --transition-fast: 0ms;
+        --transition-normal: 0ms;
+        --transition-slow: 0ms;
+    }
+
+}
